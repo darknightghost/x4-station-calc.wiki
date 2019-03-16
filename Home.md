@@ -1,6 +1,10 @@
 # X4:Foundations Station Caculator
 ## Win10 x64 packages
 
+### v0.0.3
+* Download ： [https://darknightghost.github.io/x4-station-calc/v0.0.3.7z](https://darknightghost.github.io/x4-station-calc/v0.0.3.7z)
+* SHA512 Checksum : `e75a9aa2d591a16462b7a1937427152aadd475413f3d6f91d0cfcbb9ce79408a5975a58b2b17260b8590801b5e6c003abb8d3657ca621b3cdff81c9f58114438`
+
 ### v0.0.2
 * Download ： [https://darknightghost.github.io/x4-station-calc/v0.0.2.7z](https://darknightghost.github.io/x4-station-calc/v0.0.2.7z)
 * SHA512 Checksum : `126a7465f7ffac011af0c129b6c099367fa057abd205e61a08bddf9f47efc01cb785019d12eb3c7d106afb575d1ed63b318ac111994cc381efe566a5999d9ee3`
