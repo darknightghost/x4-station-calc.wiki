@@ -2,7 +2,7 @@
 ## Win10 x64 packages
 
 ### v0.0.4
-* Download ： [https://darknightghost.github.io/x4-station-calc/v0.0.3.7z](https://darknightghost.github.io/x4-station-calc/v0.0.4.7z)
+* Download ： [https://darknightghost.github.io/x4-station-calc/v0.0.4.7z](https://darknightghost.github.io/x4-station-calc/v0.0.4.7z)
 * SHA512 Checksum : `e7606cf724273055a5ee39afcfba87366491f6d061bd72475016e115bfded006080cd0e485953aa72bff2cbdcc5e369d1d9257828d528fc16fd5bc2f05aedeb2`
 
 ### v0.0.3
