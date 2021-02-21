@@ -3,6 +3,9 @@
 [https://github.com/darknightghost/x4-station-calc/releases](https://github.com/darknightghost/x4-station-calc/releases)
 
 ## Checksum
+### v1.0.4
+* SHA512 Checksum : `ed0914ea3465906d501764a45dd8bc196d587b1623f9e68d70b6acabbcd90a4672296740df18b59a9b0c7ba7a071884247a043fcaee98c754f5d3ba12745bc3e`
+
 ### v1.0.3
 * SHA512 Checksum : `fb3ee629e772035d08987b62f3ddf8dc80901ebd26ef8204c4df89c89977b916690cc8cd7249eb98501b57c6440a29cda21e7f16b7aa073008e62bfd8c5fcead`
 
